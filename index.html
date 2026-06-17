@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FC REGALIA | ジュニアユース</title>
+  <meta name="description" content="本気で上を目指す選手が集まるジュニアユースクラブ。競争・成長・挑戦・進路・結果。" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Sans+JP:wght@300;400;500;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER / NAVIGATION
+  ============================================================ -->
+  <header id="header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <span class="logo-emblem">R</span>
+        <span class="logo-text">
+          <span class="logo-name">FC REGALIA</span>
+          <span class="logo-sub">JUNIOR YOUTH</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop">
+        <a href="#news">NEWS</a>
+        <a href="#results">RESULT</a>
+        <a href="#philosophy">PHILOSOPHY</a>
+        <a href="#achievement">ACHIEVEMENT</a>
+        <a href="#players">PLAYERS</a>
+        <a href="#staff">STAFF</a>
+        <a href="#recruit">RECRUIT</a>
+      </nav>
+
+      <a href="#trial" class="btn-trial-header">体験申込</a>
+
+      <button class="hamburger" id="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Nav -->
+    <nav class="nav-mobile" id="mobileNav">
+      <a href="#news" class="mnav-item">NEWS</a>
+      <a href="#results" class="mnav-item">MATCH RESULT</a>
+      <a href="#philosophy" class="mnav-item">PHILOSOPHY</a>
+      <a href="#achievement" class="mnav-item">ACHIEVEMENT</a>
+      <a href="#players" class="mnav-item">PLAYERS</a>
+      <a href="#staff" class="mnav-item">STAFF</a>
+      <a href="#partner" class="mnav-item">PARTNER</a>
+      <a href="#recruit" class="mnav-item">RECRUIT</a>
+      <a href="#trial" class="mnav-item mnav-cta">体験練習申込</a>
+    </nav>
+  </header>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img
+        src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=1600&q=80&auto=format&fit=crop"
+        alt="サッカー選手"
+        class="hero-img"
+        id="heroImg"
+      />
+      <div class="hero-overlay"></div>
+      <div class="hero-grain"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-label reveal-up">JUNIOR YOUTH / U-13 · U-14 · U-15</p>
+      <h1 class="hero-copy reveal-up delay-1">
+        <span class="copy-line">その一歩が、</span>
+        <span class="copy-line gold">未来を変える。</span>
+      </h1>
+      <p class="hero-sub reveal-up delay-2">
+        本気で上を目指す選手が、ここに集まる。<br />
+        競争があり、成長があり、夢への道がある。
+      </p>
+      <div class="hero-btns reveal-up delay-3">
+        <a href="#trial" class="btn-primary">
+          <span>体験練習申込</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#recruit" class="btn-secondary">
+          <span>選手募集</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-stats reveal-up delay-4">
+      <div class="stat-item">
+        <span class="stat-num" data-target="127">0</span>
+        <span class="stat-unit">名</span>
+        <span class="stat-label">Jクラブ進路実績</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="14">0</span>
+        <span class="stat-unit">年</span>
+        <span class="stat-label">クラブ創設</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="3">0</span>
+        <span class="stat-unit">冠</span>
+        <span class="stat-label">県大会優勝</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NEWS
+  ============================================================ -->
+  <section id="news" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-en">NEWS</p>
+        <h2 class="section-ja">最新ニュース</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="news-grid" id="newsGrid"></div>
+      <div class="section-more">
+        <a href="#" class="btn-outline">VIEW ALL NEWS</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MATCH RESULT
+  ============================================================ -->
+  <section id="results" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-en">MATCH RESULT</p>
+        <h2 class="section-ja">試合結果</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="result-tabs" id="resultTabs">
+        <button class="tab-btn active" data-category="U-15">U-15</button>
+        <button class="tab-btn" data-category="U-14">U-14</button>
+        <button class="tab-btn" data-category="U-13">U-13</button>
+      </div>
+
+      <div class="result-list" id="resultList"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CLUB PHILOSOPHY
+  ============================================================ -->
+  <section id="philosophy" class="section section-philosophy">
+    <div class="philosophy-bg-text">PHILOSOPHY</div>
+    <div class="container">
+      <div class="section-header">
+        <p class="section-en">CLUB PHILOSOPHY</p>
+        <h2 class="section-ja">クラブ理念</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="philosophy-grid">
+        <div class="philosophy-main">
+          <p class="philosophy-tagline">
+            「<span class="gold">挑戦</span>し続ける選手を育てる」
+          </p>
+          <p class="philosophy-body">
+            FC REGALIAは、技術・戦術・メンタル・人間性の四位一体を掲げ、
+            サッカーを通じて自立した人間を育成します。<br /><br />
+            上を目指すことを恐れず、失敗を恐れず、
+            仲間と競いながら高め合う文化を大切にしています。
+            ここには「本気」が集まる。
+          </p>
+        </div>
+        <div class="philosophy-values">
+          <div class="value-card">
+            <span class="value-icon">⚡</span>
+            <h3>競争</h3>
+            <p>全ポジション、レギュラーは毎試合争われる。競争こそ成長の源泉。</p>
+          </div>
+          <div class="value-card">
+            <span class="value-icon">📈</span>
+            <h3>成長</h3>
+            <p>個人の課題を可視化し、データと感覚の両面から継続的に伸ばす。</p>
+          </div>
+          <div class="value-card">
+            <span class="value-icon">🎯</span>
+            <h3>挑戦</h3>
+            <p>上のカテゴリ、格上のチームへ積極的に挑む姿勢を育む。</p>
+          </div>
+          <div class="value-card">
+            <span class="value-icon">🏫</span>
+            <h3>進路</h3>
+            <p>Jクラブ・強豪高校・トレセンへの道を全力でサポートする。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ACHIEVEMENT
+  ============================================================ -->
+  <section id="achievement" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-en">ACHIEVEMENT</p>
+        <h2 class="section-ja">進路実績</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="achievement-intro">
+        <p>卒業生の多くがサッカーを続け、上のステージへ進んでいます。</p>
+      </div>
+
+      <div class="achievement-grid" id="achievementGrid"></div>
+
+      <div class="achievement-timeline">
+        <h3 class="ach-title-sub">主要大会成績</h3>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PLAYERS
+  ============================================================ -->
+  <section id="players" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-en">PLAYER</p>
+        <h2 class="section-ja">注目選手</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="players-grid" id="playersGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STAFF
+  ============================================================ -->
+  <section id="staff" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-en">STAFF</p>
+        <h2 class="section-ja">スタッフ紹介</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="staff-grid" id="staffGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PARTNER
+  ============================================================ -->
+  <section id="partner" class="section section-dark section-partner">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-en">PARTNER</p>
+        <h2 class="section-ja">パートナー企業</h2>
+        <div class="section-line"></div>
+      </div>
+      <p class="partner-intro">FC REGALIAの活動を支えてくださるパートナー企業様です。</p>
+      <div class="partner-grid" id="partnerGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       RECRUIT (CTA)
+  ============================================================ -->
+  <section id="recruit" class="section section-recruit">
+    <div class="recruit-bg-text">RECRUIT</div>
+    <div class="container">
+      <div class="recruit-inner">
+        <p class="section-en" style="text-align:center;">PLAYER RECRUIT</p>
+        <h2 class="recruit-heading">
+          あなたの<span class="gold">本気</span>を、<br />
+          待っています。
+        </h2>
+        <p class="recruit-body">
+          U-13・U-14・U-15 各カテゴリで選手を募集中。<br />
+          体験練習は随時受付中。まずは一歩、グラウンドへ来てください。
+        </p>
+        <div class="recruit-categories">
+          <div class="rec-cat">U-13<span>（中学1年生）</span></div>
+          <div class="rec-cat">U-14<span>（中学2年生）</span></div>
+          <div class="rec-cat">U-15<span>（中学3年生）</span></div>
+        </div>
+        <div id="trial" class="recruit-btns">
+          <a href="#" class="btn-primary btn-large">
+            <span>体験練習を申し込む</span>
+            <svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="tel:0120000000" class="btn-tel">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>0120-XXX-XXX</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">FC REGALIA</span>
+          <p>本気で上を目指す選手が集まるジュニアユースクラブ</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>MENU</h4>
+            <a href="#news">News</a>
+            <a href="#results">Match Result</a>
+            <a href="#philosophy">Philosophy</a>
+            <a href="#achievement">Achievement</a>
+          </div>
+          <div class="footer-col">
+            <h4>CLUB</h4>
+            <a href="#players">Players</a>
+            <a href="#staff">Staff</a>
+            <a href="#partner">Partner</a>
+            <a href="#recruit">Recruit</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 FC REGALIA Junior Youth. All Rights Reserved.</p>
+        <p class="footer-note">※このサイトは営業用サンプルです。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
